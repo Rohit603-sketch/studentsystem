@@ -11,10 +11,10 @@ print("marks:"marks)
 
 print("===== Student Management System =====")
 
-name = input("Enter Student Name: ")
-age = input("Enter Student Age: ")
-course = input("Enter Course: ")
-marks = int(input("Enter Marks: "))
+name = input("rohit")
+age = input("22")
+course = input("data science")
+marks = int(input("90"))
 
 print("\nStudent Details")
 print("----------------")
